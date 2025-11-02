@@ -1,0 +1,72 @@
+
+.text-center{
+    text-align:  center;
+}
+body{
+    width: 60%;
+    text-align: center;
+}
+h1{
+    color: red;
+}
+p{
+    margin-top: -15px;
+}
+table, td,th{
+    border: 1px solid black;
+    
+}
+.table-box{
+    border: 2px solid black;
+    width: 100%;
+    padding-bottom: 20px;
+    margin: 20px 0;
+    
+    
+}
+.table-container{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+.table1{
+    width: 100%;
+}
+
+.table2 td, .table3 td, .table6 td{
+    width: 50px;
+}
+
+.table4{
+    margin-top: 20px;
+    width: 100%;
+}
+.table4 th{
+    width: 40%;
+}
+.table4 td{
+    color: red;
+    font-weight: bold;
+}
+.table5, .table6{
+    width: 20%;
+}
+.table7, .table8{
+    width: 40%;
+}
+.blue-color{
+    background-color: rgb(105, 134, 197);
+}
+.yellow-color{
+    background-color: rgb(253, 253, 147);
+}
+.orange-color{
+    background-color: rgb(245, 185, 73);
+}
+.pink-color{
+    background-color: rgb(240, 171, 182);
+    color: red;
+}
+.green-color{
+    background-color: rgb(133, 235, 133);
+}
